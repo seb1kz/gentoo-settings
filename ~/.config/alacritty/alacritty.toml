@@ -1,41 +1,41 @@
-[font]
-size = 13.0
-
-[font.bold]
-family = "ComicShannsMono Nerd Font"
-
 [window]
-# Lekka przezroczystość ładnie zmiesza terminal z tapetą w tle
-opacity = 0.88
-blur = true
+opacity = 0.8
+
+[font]
+size = 12.0
+
+[font.normal]
+family = "JetBrains Mono"
+style = "ExtraBold"
 
 [colors.primary]
-background = '0x282a36'
-foreground = '0xf8f8f2'
+background = "#232629"
+foreground = "#fcfcfc"
 
 [colors.cursor]
-text = '0x282a36'
-cursor = '0xf8f8f2'
+text = "#232629"
+cursor = "#9b59b6"
+
+[colors.selection]
+text = "#fcfcfc"
+background = "#8e44ad"
 
 [colors.normal]
-black   = '0x21222c'
-red     = '0xff5555'
-green   = '0x50fa7b'
-yellow  = '0xf1fa8c'
-blue    = '0xbd93f9'
-magenta = '0xff79c6'
-cyan    = '0x8be9fd'
-white   = '0xf8f8f2'
+black   = "#232629"
+red     = "#ed1515"
+green   = "#11d116"
+yellow  = "#f67400"
+blue    = "#1d99f3"
+magenta = "#9b59b6"
+cyan    = "#1abc9c"
+white   = "#fcfcfc"
 
 [colors.bright]
-black   = '0x6272a4'
-red     = '0xff6e6e'
-green   = '0x69ff94'
-yellow  = '0xffffa5'
-blue    = '0xd6acff'
-magenta = '0xff92d0'
-cyan    = '0xa4ffff'
-white   = '0xffffff'
-
-[terminal.shell]
-program = "/bin/mksh"
+black   = "#7f8c8d"
+red     = "#c0392b"
+green   = "#1cdc9a"
+yellow  = "#fdbc4b"
+blue    = "#3daee9"
+magenta = "#8e44ad"
+cyan    = "#16a085"
+white   = "#ffffff"
