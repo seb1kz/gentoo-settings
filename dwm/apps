@@ -1,8 +1,8 @@
 rofi - app launcher
-firefox-librewolf - web browser
+firefox-librewolf,zen - web browser
 flameshot - screenshot
 alacritty - terminal
 ranger\thunar - file manager
 feh - wallpaper
-xrandr
-xinput
+xrandr - monitor info
+xinput - hardware info
