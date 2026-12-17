@@ -2,18 +2,18 @@
 
 /* appearance */
 static const char *browsercmd[] = { "firefox", NULL };
-static const unsigned int borderpx  = 1;        /* border pixel of windows */
+static const unsigned int borderpx  = 0;        /* border pixel of windows */
 static const unsigned int snap      = 60;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
-static const char *fonts[]          = { "ComicShannsMono Nerd Font:size=12" };
-static const char dmenufont[]       = "ComicShannsMono Nerd Font:size=12";
-static const char col_bg0[]       = "#282a36"; /* Tło główne (Dracula Background) */
-static const char col_bg1[]       = "#44475a"; /* Tło nieaktywne / ramka nieaktywna (Current Line / Selection) */
-static const char col_bg2[]       = "#282a36"; /* Tło aktywnego tagu/elementu (Comment / Dark Purple Accent) */
-static const char col_fg0[]       = "#f8f8f2"; /* Główny jasny tekst (Dracula Foreground) */
-static const char col_blue[]      = "#bd93f9"; /* Akcent fioletowy - ramka aktywnego okna (Purple) */
-static const char col_fg2[]       = "#6272a4"; /* Przygaszony tekst (Comment) */
+static const char *fonts[]          = { "JetBrains Mono ExtraBold:size=12" };
+static const char dmenufont[]       = "JetBrains Mono ExtraBold:size=12";
+static const char col_bg0[]       = "#232629"; /* Tło główne (Breeze Dark Window) */
+static const char col_bg1[]       = "#31363b"; /* Tło nieaktywne / ramka nieaktywna (Breeze Dark Button / Frame) */
+static const char col_bg2[]       = "#1d2023"; /* Tło aktywnego tagu/elementu (Breeze Dark View / Darker Accent) */
+static const char col_fg0[]       = "#eff0f1"; /* Główny jasny tekst (Breeze Dark Text) */
+static const char col_blue[]      = "#3daee9"; /* Akcent błękitny - ramka aktywnego okna (Breeze Highlight) */
+static const char col_fg2[]       = "#7f8c8d"; /* Przygaszony tekst (Breeze Dark Muted) */
 
 static const char *colors[][3]    = {
     /*               fg         bg         border   */
