@@ -6,3 +6,4 @@ ranger\thunar - file manager
 feh - wallpaper
 xrandr - monitor info
 xinput - hardware info
+picom - backend compositor
