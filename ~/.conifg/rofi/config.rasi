@@ -17,25 +17,25 @@ configuration {
 
 @theme "storm"
 
-/* ── Palette (Dracula Theme) ───────────────────────────────────────────── */
+/* ── Palette (Breeze Dark Theme) ──────────────────────────────────────── */
 * {
-    bg0:       #282a36;   /* Dracula Background */
-    bg1:       #383a59;   /* Tło elementu */
-    bg2:       #44475a;   /* Dracula Selection / tło akcentu */
-    bg3:       #6272a4;   /* Dracula Comment / active selection */
-    fg0:       #f8f8f2;   /* Dracula Foreground (główny jasny tekst) */
-    fg1:       #50fa7b;   /* Zaznaczony tekst (Dracula Green) */
-    fg2:       #6272a4;   /* Przygaszony tekst */
-    red:       #ff5555;
-    green:     #50fa7b;
-    yellow:    #f1fa8c;
-    blue:      #8be9fd;
-    magenta:   #ff79c6;
-    cyan:      #8be9fd;
-    purple:    #bd93f9;   /* Dracula Purple */
+    bg0:       #232629;   /* Breeze Dark Window Background */
+    bg1:       #1d2023;   /* Breeze Dark View / Darker */
+    bg2:       #31363b;   /* Breeze Dark Selection / Button / Frame */
+    bg3:       #4d4d4d;   /* Aktywne zaznaczenie / tło akcentu */
+    fg0:       #eff0f1;   /* Breeze Dark Foreground (główny jasny tekst) */
+    fg1:       #3daee9;   /* Zaznaczony tekst (Breeze Blue) */
+    fg2:       #7f8c8d;   /* Przygaszony tekst (Breeze Muted) */
+    red:       #da4453;
+    green:     #27ae60;
+    yellow:    #fdbc4b;
+    blue:      #3daee9;   /* Breeze Highlight Blue */
+    magenta:   #9b59b6;
+    cyan:      #1abc9c;
+    purple:    #8e44ad;
 
-    accent:    @purple;
-    urgent:    @yellow;
+    accent:    @blue;
+    urgent:    @red;
 
     background-color: transparent;
     text-color:       @fg0;
@@ -46,7 +46,7 @@ window {
     width:              500px;
     background-color: @bg0;
     border:             1px;
-    border-color:       @fg2;
+    border-color:       @bg2;
     border-radius:      0px;
     padding:            0;
 }
@@ -78,7 +78,7 @@ inputbar {
 prompt {
     background-color: transparent;
     text-color:         @accent;
-    font:               "ComicShannsMono Nerd Font 12";
+    font:               "JetBrains Mono ExtraBold 12";
 }
 
 entry {
@@ -86,7 +86,7 @@ entry {
     text-color:         @fg0;
     placeholder:        "";
     placeholder-color: @fg2;
-    font:               "ComicShannsMono Nerd Font 12";
+    font:               "JetBrains Mono ExtraBold 12";
     cursor:             text;
 }
 
@@ -174,7 +174,7 @@ element-text {
     text-color:         inherit;
     cursor:             inherit;
     vertical-align:     0.5;
-    font:               "ComicShannsMono Nerd Font 12";
+    font:               "JetBrains Mono ExtraBold 12";
 }
 
 /* ── Message ──────────────────────────────────────────────────────────── */
@@ -188,5 +188,5 @@ message {
 textbox {
     background-color: transparent;
     text-color:         @fg2;
-    font:               "ComicShannsMono Nerd Font 12";
+    font:               "JetBrains Mono ExtraBold 12";
 }
