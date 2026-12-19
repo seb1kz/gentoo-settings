@@ -1,19 +1,20 @@
 /* See LICENSE file for copyright and license details. */
 
 /* appearance */
+static const unsigned int gappx = 6; /* odstęp między oknami w pikselach */
 static const char *browsercmd[] = { "firefox", NULL };
 static const unsigned int borderpx  = 0;        /* border pixel of windows */
-static const unsigned int snap      = 60;       /* snap pixel */
+static const unsigned int snap      = 50;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
 static const char *fonts[]          = { "JetBrains Mono ExtraBold:size=12" };
 static const char dmenufont[]       = "JetBrains Mono ExtraBold:size=12";
-static const char col_bg0[]       = "#232629"; /* Tło główne (Breeze Dark Window) */
-static const char col_bg1[]       = "#31363b"; /* Tło nieaktywne / ramka nieaktywna (Breeze Dark Button / Frame) */
-static const char col_bg2[]       = "#1d2023"; /* Tło aktywnego tagu/elementu (Breeze Dark View / Darker Accent) */
-static const char col_fg0[]       = "#eff0f1"; /* Główny jasny tekst (Breeze Dark Text) */
-static const char col_blue[]      = "#3daee9"; /* Akcent błękitny - ramka aktywnego okna (Breeze Highlight) */
-static const char col_fg2[]       = "#7f8c8d"; /* Przygaszony tekst (Breeze Dark Muted) */
+static const char col_bg0[]         = "#1e1b18"; /* Tło główne (cienie drzew i ziemi) */
+static const char col_bg1[]         = "#3a3228"; /* Tło nieaktywne / ramka nieaktywna */
+static const char col_bg2[]         = "#2a241e"; /* Tło aktywnego tagu/elementu */
+static const char col_fg0[]         = "#d9cfb8"; /* Główny jasny tekst (mgła i refleksy) */
+static const char col_blue[]        = "#7b939d"; /* Akcent błękitny - ramka aktywnego okna */
+static const char col_fg2[]         = "#6e7346"; /* Oliwkowo-złoty akcent */
 
 static const char *colors[][3]    = {
     /*               fg         bg         border   */
