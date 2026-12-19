@@ -17,22 +17,22 @@ configuration {
 
 @theme "storm"
 
-/* ── Palette (Breeze Dark Theme) ──────────────────────────────────────── */
+/* ── Palette (Wallpaper Earthy Theme) ─────────────────────────────────── */
 * {
-    bg0:       #232629;   /* Breeze Dark Window Background */
-    bg1:       #1d2023;   /* Breeze Dark View / Darker */
-    bg2:       #31363b;   /* Breeze Dark Selection / Button / Frame */
-    bg3:       #4d4d4d;   /* Aktywne zaznaczenie / tło akcentu */
-    fg0:       #eff0f1;   /* Breeze Dark Foreground (główny jasny tekst) */
-    fg1:       #3daee9;   /* Zaznaczony tekst (Breeze Blue) */
-    fg2:       #7f8c8d;   /* Przygaszony tekst (Breeze Muted) */
-    red:       #da4453;
-    green:     #27ae60;
-    yellow:    #fdbc4b;
-    blue:      #3daee9;   /* Breeze Highlight Blue */
-    magenta:   #9b59b6;
-    cyan:      #1abc9c;
-    purple:    #8e44ad;
+    bg0:       #1e1b18;   /* Tło główne (głębokie cienie drzew i ziemi) */
+    bg1:       #2a241e;   /* Tło ciemniejsze / akcent */
+    bg2:       #3a3228;   /* Tło zaznaczenia / ramka */
+    bg3:       #4a3f33;   /* Aktywne zaznaczenie / mocniejszy brąz */
+    fg0:       #d9cfb8;   /* Główny jasny tekst (mgła i refleksy) */
+    fg1:       #94aeb8;   /* Zaznaczony tekst (chłodny błękit gór) */
+    fg2:       #8c8273;   /* Przygaszony tekst */
+    red:       #a65d47;
+    green:     #6e7346;
+    yellow:    #b37d52;
+    blue:      #7b939d;   /* Główny błękitny akcent */
+    magenta:   #8f6d73;
+    cyan:      #6a8a82;
+    purple:    #8f6d73;
 
     accent:    @blue;
     urgent:    @red;
