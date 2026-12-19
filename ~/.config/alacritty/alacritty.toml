@@ -1,5 +1,5 @@
 [window]
-opacity = 0.8
+opacity = 0.85
 
 [font]
 size = 12.0
@@ -8,34 +8,42 @@ size = 12.0
 family = "JetBrains Mono"
 style = "ExtraBold"
 
+[font.bold]
+family = "JetBrains Mono"
+style = "ExtraBold"
+
+[font.italic]
+family = "JetBrains Mono"
+style = "ExtraBold Italic"
+
+[font.bold_italic]
+family = "JetBrains Mono"
+style = "ExtraBold Italic"
+
 [colors.primary]
-background = "#232629"
-foreground = "#fcfcfc"
+background = "#1e1b18"
+foreground = "#d9cfb8"
 
 [colors.cursor]
-text = "#232629"
-cursor = "#9b59b6"
-
-[colors.selection]
-text = "#fcfcfc"
-background = "#8e44ad"
+text = "#1e1b18"
+cursor = "#d9cfb8"
 
 [colors.normal]
-black   = "#232629"
-red     = "#ed1515"
-green   = "#11d116"
-yellow  = "#f67400"
-blue    = "#1d99f3"
-magenta = "#9b59b6"
-cyan    = "#1abc9c"
-white   = "#fcfcfc"
+black   = "#1e1b18"
+red     = "#a65d47"
+green   = "#6e7346"
+yellow  = "#b37d52"
+blue    = "#7b939d"
+magenta = "#8f6d73"
+cyan    = "#6a8a82"
+white   = "#c5baa2"
 
 [colors.bright]
-black   = "#7f8c8d"
-red     = "#c0392b"
-green   = "#1cdc9a"
-yellow  = "#fdbc4b"
-blue    = "#3daee9"
-magenta = "#8e44ad"
-cyan    = "#16a085"
-white   = "#ffffff"
+black   = "#3a3228"
+red     = "#c2745c"
+green   = "#8a8f5c"
+yellow  = "#cc9668"
+blue    = "#94aeb8"
+magenta = "#ab878d"
+cyan    = "#83a69d"
+white   = "#e6dec8"
