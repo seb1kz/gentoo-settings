@@ -8,3 +8,4 @@ xrandr - monitor info
 xinput - hardware info
 picom - backend compositor
 theme - everforest
+zsh,ohmyzsh - shell
