@@ -15,24 +15,22 @@ configuration {
     fixed-height: true;
 }
 
-@theme "storm"
-
-/* ── Palette (Wallpaper Earthy Theme) ─────────────────────────────────── */
+/* ── Palette (Adwaita GTK4 Dark) ─────────────────────────────────────── */
 * {
-    bg0:       #1e1b18;   /* Tło główne (głębokie cienie drzew i ziemi) */
-    bg1:       #2a241e;   /* Tło ciemniejsze / akcent */
-    bg2:       #3a3228;   /* Tło zaznaczenia / ramka */
-    bg3:       #4a3f33;   /* Aktywne zaznaczenie / mocniejszy brąz */
-    fg0:       #d9cfb8;   /* Główny jasny tekst (mgła i refleksy) */
-    fg1:       #94aeb8;   /* Zaznaczony tekst (chłodny błękit gór) */
-    fg2:       #8c8273;   /* Przygaszony tekst */
-    red:       #a65d47;
-    green:     #6e7346;
-    yellow:    #b37d52;
-    blue:      #7b939d;   /* Główny błękitny akcent */
-    magenta:   #8f6d73;
-    cyan:      #6a8a82;
-    purple:    #8f6d73;
+    bg0:       #1e1e1e;   /* główne tło okna */
+    bg1:       #242424;   /* tło paneli */
+    bg2:       #383838;   /* ramka / separator */
+    bg3:       #3584e4;   /* aktywne zaznaczenie (Adwaita blue) */
+    fg0:       #deddda;   /* główny tekst */
+    fg1:       #ffffff;   /* tekst na zaznaczeniu */
+    fg2:       #9a9996;   /* przygaszony tekst / placeholder */
+    red:       #e01b24;
+    green:     #2ec27e;
+    yellow:    #e5a50a;
+    blue:      #3584e4;
+    magenta:   #9141ac;
+    cyan:      #2190a4;
+    purple:    #9141ac;
 
     accent:    @blue;
     urgent:    @red;
@@ -68,8 +66,8 @@ mainbox {
 
 /* ── Input bar ────────────────────────────────────────────────────────── */
 inputbar {
-    background-color: @bg0;
-    padding:            1px 10px;
+    background-color: @bg1;
+    padding:            6px 10px;
     margin:             0 0 10px 0;
     children:           [ prompt, entry ];
     spacing:            6px;
@@ -85,7 +83,7 @@ entry {
     background-color: transparent;
     text-color:         @fg0;
     placeholder:        "";
-    placeholder-color: @fg2;
+    placeholder-color:  @fg2;
     font:               "JetBrains Mono ExtraBold 12";
     cursor:             text;
 }
@@ -99,7 +97,7 @@ button {
 
 button selected {
     background-color: @accent;
-    text-color:         @bg0;
+    text-color:         @fg1;
 }
 
 /* ── List view ────────────────────────────────────────────────────────── */
@@ -146,20 +144,216 @@ element normal.active {
 }
 
 element selected.normal {
-    background-color: @bg2;
+    background-color: @bg3;
     text-color:         @fg1;
     border-color:       @accent;
 }
 
 element selected.urgent {
     background-color: @bg3;
-    text-color:         @urgent;
+    text-color:         @fg1;
     border-color:       @urgent;
 }
 
 element selected.active {
     background-color: @bg3;
-    text-color:         @cyan;
+    text-color:         @fg1;
+    border-color:       @cyan;
+}
+
+element-icon {
+    background-color: transparent;
+    size:               24px;
+    cursor:             inherit;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:         inherit;
+    cursor:             inherit;
+    vertical-align:     0.5;
+    font:               "JetBrains Mono ExtraBold 12";
+}
+
+/* ── Message ──────────────────────────────────────────────────────────── */
+message {
+    background-color: @bg2;
+    border-radius:      0px;
+    padding:            8px 12px;
+    margin:             0 0 10px 0;
+}
+
+textbox {
+    background-color: transparent;
+    text-color:         @fg2;
+    font:               "JetBrains Mono ExtraBold 12";
+}
+➜  rofi sudo vim config.rasi
+➜  rofi sudo vim config.rasi
+➜  rofi cat config.rasi
+configuration {
+    modes:              "drun";
+    sorting-method:     "normal";
+    show-icons:         false;
+    terminal:           "kitty";
+    editor:             "micro";
+    matching:           "regex";
+    drun-match-fields:  "name";
+    kb-move-char-forward: "Right";
+    kb-move-char-back: "Left";
+    kb-mode-next: "Alt+Right";
+    window-format: "{n} {t}";
+    kb-mode-previous: "Alt+Left";
+    drun-display-format: "{name}";
+    fixed-height: true;
+}
+
+/* ── Palette (Adwaita GTK4 Dark) ─────────────────────────────────────── */
+* {
+    bg0:       #1e1e1e;   /* główne tło okna */
+    bg1:       #242424;   /* tło paneli */
+    bg2:       #383838;   /* ramka / separator */
+    bg3:       #3584e4;   /* aktywne zaznaczenie (Adwaita blue) */
+    fg0:       #ffffff;   /* biała czcionka */
+    fg1:       #ffffff;   /* tekst na zaznaczeniu */
+    fg2:       #9a9996;   /* przygaszony tekst / placeholder */
+    red:       #e01b24;
+    green:     #2ec27e;
+    yellow:    #e5a50a;
+    blue:      #3584e4;
+    magenta:   #9141ac;
+    cyan:      #2190a4;
+    purple:    #9141ac;
+
+    accent:    @blue;
+    urgent:    @red;
+
+    background-color: transparent;
+    text-color:       @fg0;
+}
+
+/* ── Window ───────────────────────────────────────────────────────────── */
+window {
+    width:              500px;
+    background-color: @bg0;
+    border:             1px;
+    border-color:       @bg2;
+    border-radius:      0px;
+    padding:            0;
+}
+
+listbox {
+    padding:            12px;
+    spacing:            0;
+    background-color: transparent;
+    children:           [ listview ];
+}
+
+/* ── Main box ─────────────────────────────────────────────────────────── */
+mainbox {
+    background-color: transparent;
+    children:           [ inputbar, message, listview ];
+    spacing:            0;
+    padding:            12px;
+}
+
+/* ── Input bar ────────────────────────────────────────────────────────── */
+inputbar {
+    background-color: @bg1;
+    padding:            6px 10px;
+    margin:             0 0 10px 0;
+    children:           [ prompt, entry ];
+    spacing:            6px;
+}
+
+prompt {
+    background-color: transparent;
+    text-color:         @accent;
+    font:               "JetBrains Mono ExtraBold 12";
+}
+
+entry {
+    background-color: transparent;
+    text-color:         @fg0;
+    placeholder:        "";
+    placeholder-color:  @fg2;
+    font:               "JetBrains Mono ExtraBold 12";
+    cursor:             text;
+}
+
+button {
+    background-color: @bg2;
+    text-color:         @fg0;
+    border-radius:      1px;
+    cursor:             pointer;
+}
+
+button selected {
+    background-color: @accent;
+    text-color:         @fg1;
+}
+
+/* ── List view ────────────────────────────────────────────────────────── */
+listview {
+    background-color: transparent;
+    columns:            1;
+    lines:              5;
+    spacing:            4px;
+    fixed-height:       false;
+}
+
+scrollbar {
+    width:              4px;
+    handle-width:       4px;
+    background-color: @bg2;
+    handle-color:       @accent;
+    border-radius:      0px;
+}
+
+/* ── List elements ────────────────────────────────────────────────────── */
+element {
+    background-color: transparent;
+    text-color:         @fg0;
+    border-radius:      0px;
+    padding:            8px 10px;
+    spacing:            8px;
+    orientation:        horizontal;
+    cursor:             pointer;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: @bg0;
+    text-color:       @fg0;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: @bg0;
+    text-color:       @urgent;
+}
+
+element normal.active,
+element alternate.active {
+    background-color: @bg0;
+    text-color:       @cyan;
+}
+
+element selected.normal {
+    background-color: @bg3;
+    text-color:         @fg1;
+    border-color:       @accent;
+}
+
+element selected.urgent {
+    background-color: @bg3;
+    text-color:         @fg1;
+    border-color:       @urgent;
+}
+
+element selected.active {
+    background-color: @bg3;
+    text-color:         @fg1;
     border-color:       @cyan;
 }
 
