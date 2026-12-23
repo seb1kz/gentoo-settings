@@ -197,7 +197,3 @@ oxwm.key.chord({
 -- Autostart
 -------------------------------------------------------------------------------
 oxwm.autostart("picom")
-oxwm.autostart("feh --bg-fill /home/o/pliki/blue.png")
-oxwm.autostart("xrandr --output HDMI-1 --mode 1920x1080 --rate 240.00")
-oxwm.autostart("xinput set-prop 6 libinput Accel Profile Enabled 0, 1")
-oxwm.autostart("xinput set-prop 6 libinput Accel Speed -0.5")
