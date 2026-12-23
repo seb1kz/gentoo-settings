@@ -21,29 +21,33 @@ family = "JetBrains Mono"
 style = "ExtraBold Italic"
 
 [colors.primary]
-background = "#1e1b18"
-foreground = "#d9cfb8"
+background = "#1e1e1e"
+foreground = "#deddda"
 
 [colors.cursor]
-text = "#1e1b18"
-cursor = "#d9cfb8"
+text = "#1e1e1e"
+cursor = "#ffffff"
+
+[colors.selection]
+text = "#ffffff"
+background = "#3584e4"
 
 [colors.normal]
-black   = "#1e1b18"
-red     = "#a65d47"
-green   = "#6e7346"
-yellow  = "#b37d52"
-blue    = "#7b939d"
-magenta = "#8f6d73"
-cyan    = "#6a8a82"
-white   = "#c5baa2"
+black   = "#1e1e1e"
+red     = "#e01b24"
+green   = "#2ec27e"
+yellow  = "#e5a50a"
+blue    = "#3584e4"
+magenta = "#9141ac"
+cyan    = "#2190a4"
+white   = "#deddda"
 
 [colors.bright]
-black   = "#3a3228"
-red     = "#c2745c"
-green   = "#8a8f5c"
-yellow  = "#cc9668"
-blue    = "#94aeb8"
-magenta = "#ab878d"
-cyan    = "#83a69d"
-white   = "#e6dec8"
+black   = "#5e5c64"
+red     = "#ff7b63"
+green   = "#57e389"
+yellow  = "#f8e45c"
+blue    = "#62a0ea"
+magenta = "#c061cb"
+cyan    = "#4fd2fd"
+white   = "#ffffff"
