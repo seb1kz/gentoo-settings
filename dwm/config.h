@@ -7,19 +7,18 @@ static const unsigned int borderpx  = 0;        /* border pixel of windows */
 static const unsigned int snap      = 50;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
-static const char *fonts[]          = { "JetBrains Mono ExtraBold:size=12" };
-static const char dmenufont[]       = "JetBrains Mono ExtraBold:size=12";
-static const char col_bg0[]         = "#1e1b18"; /* Tło główne (cienie drzew i ziemi) */
-static const char col_bg1[]         = "#3a3228"; /* Tło nieaktywne / ramka nieaktywna */
-static const char col_bg2[]         = "#2a241e"; /* Tło aktywnego tagu/elementu */
-static const char col_fg0[]         = "#d9cfb8"; /* Główny jasny tekst (mgła i refleksy) */
-static const char col_blue[]        = "#7b939d"; /* Akcent błękitny - ramka aktywnego okna */
-static const char col_fg2[]         = "#6e7346"; /* Oliwkowo-złoty akcent */
+static const char *fonts[]          = { "JetBrains Mono ExtraBold:size=13" };
+static const char dmenufont[]       = "JetBrains Mono ExtraBold:size=13";
+static const char col_bg[]          = "#1e1e1e"; /* Adwaita dark window bg */
+static const char col_border[]      = "#1e1e1e"; /* subtelna ramka */
+static const char col_fg[]          = "#ffffff"; /* przygaszony tekst */
+static const char col_fg_sel[]      = "#ffffff"; /* jasny tekst na akcencie */
+static const char col_accent[]      = "#1e1e1e"; /* Adwaita accent blue */
 
-static const char *colors[][3]    = {
-    /*               fg         bg         border   */
-    [SchemeNorm] = { col_fg0,   col_bg0, col_bg1 },  /* Nieaktywne okna i tagi */
-    [SchemeSel]  = { col_fg0,   col_bg2, col_blue }, /* Aktywne okno i zaznaczony tag */
+static const char *colors[][3]      = {
+	/*               fg          bg          border     */
+	[SchemeNorm] = { col_fg,     col_bg,     col_border },
+	[SchemeSel]  = { col_fg_sel, col_accent, col_accent },
 };
 
 /* tagging */
