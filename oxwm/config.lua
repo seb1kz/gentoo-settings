@@ -83,9 +83,9 @@ oxwm.set_tags(tags)
 -------------------------------------------------------------------------------
 -- Layouts
 -------------------------------------------------------------------------------
-oxwm.set_layout_symbol("tiling", "[]=")
-oxwm.set_layout_symbol("normie", "><>")
-oxwm.set_layout_symbol("tabbed", "[M]")
+oxwm.set_layout_symbol("tiling", "")
+oxwm.set_layout_symbol("normie", "")
+oxwm.set_layout_symbol("tabbed", "")
 
 oxwm.set_attach_method("aside")
 
@@ -93,7 +93,7 @@ oxwm.set_attach_method("aside")
 -- Appearance
 -------------------------------------------------------------------------------
 -- W dwm miałeś borderpx = 0 i gappx = 6
-oxwm.border.set_width(0)
+oxwm.border.set_width(3)
 oxwm.border.set_focused_color(colors.accent)
 oxwm.border.set_unfocused_color(colors.border)
 
@@ -196,4 +196,3 @@ oxwm.key.chord({
 -------------------------------------------------------------------------------
 -- Autostart
 -------------------------------------------------------------------------------
-oxwm.autostart("picom")
