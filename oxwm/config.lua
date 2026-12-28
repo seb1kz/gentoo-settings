@@ -39,31 +39,6 @@ local tags = { "1", "2", "3", "4", "5", "6" }
 local bar_font = "JetBrains Mono ExtraBold:size=12"
 
 local blocks = {
-    oxwm.bar.block.ram({
-        format = "Ram: {used}/{total} GB",
-        interval = 5,
-        color = colors.fg,
-        underline = true,
-    }),
-    oxwm.bar.block.static({
-        text = "│",
-        interval = 999999999,
-        color = colors.fg,
-        underline = false,
-    }),
-    oxwm.bar.block.shell({
-        format = "{}",
-        command = "uname -r",
-        interval = 999999999,
-        color = colors.fg,
-        underline = true,
-    }),
-    oxwm.bar.block.static({
-        text = "│",
-        interval = 999999999,
-        color = colors.fg,
-        underline = false,
-    }),
     oxwm.bar.block.datetime({
         format = "{}",
         date_format = "%d.%m - %H:%M",
